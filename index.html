@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Your Name] | Bookkeeper</title>
+<meta name="description" content="Bookkeeping services for Australian small businesses: BAS, GST, payroll, bank reconciliation and monthly reporting.">
+<style>
+  :root{
+    --bg:#fafaf7; --surface:#ffffff; --text:#1c2321; --muted:#5d6865;
+    --accent:#1f6f5c; --accent-soft:#e3f0ec; --border:#e3e6e2;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#121715; --surface:#1a211f; --text:#eef2f0; --muted:#9aa7a3; --accent:#5cc2a6; --accent-soft:#1d2e29; --border:#2a3532; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  header.nav{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);z-index:10}
+  .nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  .brand{font-weight:700;text-decoration:none;color:var(--text)}
+  .nav nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-size:.95rem}
+  .nav nav a:hover{color:var(--accent)}
+  .hero{padding:80px 0 56px}
+  .eyebrow{display:inline-block;background:var(--accent-soft);color:var(--accent);padding:4px 12px;border-radius:99px;font-size:.85rem;font-weight:600}
+  h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:18px 0 14px}
+  .lead{font-size:1.15rem;color:var(--muted);max-width:640px}
+  .btns{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn{padding:11px 22px;border-radius:8px;text-decoration:none;font-weight:600;border:1px solid var(--accent)}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn.ghost{color:var(--accent)}
+  section{padding:48px 0}
+  h2{font-size:1.6rem;margin:0 0 8px}
+  .sub{color:var(--muted);margin:0 0 28px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:22px}
+  .card h3{margin:0 0 6px;font-size:1.05rem}
+  .card p{margin:0;color:var(--muted);font-size:.95rem}
+  .tags{display:flex;flex-wrap:wrap;gap:8px}
+  .tag{background:var(--surface);border:1px solid var(--border);padding:6px 14px;border-radius:99px;font-size:.9rem}
+  table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden;font-size:.92rem}
+  th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--border)}
+  th{background:var(--accent-soft);color:var(--accent)}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+  tr:last-child td{border-bottom:0}
+  .note{font-size:.85rem;color:var(--muted);margin-top:10px}
+  .timeline{border-left:2px solid var(--border);padding-left:22px}
+  .timeline .item{margin-bottom:24px;position:relative}
+  .timeline .item::before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+  .timeline h3{margin:0;font-size:1.05rem}
+  .timeline .when{color:var(--muted);font-size:.88rem}
+  footer{border-top:1px solid var(--border);padding:32px 0;color:var(--muted);font-size:.9rem}
+  .contact-list{list-style:none;padding:0;margin:0}
+  .contact-list li{margin-bottom:8px}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">[Your Name]</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#work">Sample work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <span class="eyebrow">Bookkeeper · Australia</span>
+      <h1>Accurate books, on-time lodgements, no surprises at tax time.</h1>
+      <p class="lead">I help Australian small businesses keep their finances clean and compliant: bank reconciliation, GST, BAS preparation, payroll and clear monthly reports you can actually understand.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn ghost" href="#work">See sample work</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <section id="services">
+      <h2>Services</h2>
+      <p class="sub">Practical bookkeeping for sole traders, partnerships and small companies.</p>
+      <div class="grid">
+        <div class="card"><h3>Bank &amp; Credit Card Reconciliation</h3><p>Every transaction coded and matched, so your records agree with your bank each month.</p></div>
+        <div class="card"><h3>GST &amp; BAS Preparation</h3><p>Accurate GST tracking and BAS worked up ahead of each due date.</p></div>
+        <div class="card"><h3>Payroll &amp; Super</h3><p>Pay runs, payslips, Single Touch Payroll and superannuation tracking.</p></div>
+        <div class="card"><h3>Accounts Payable &amp; Receivable</h3><p>Bills entered and scheduled, invoices issued, overdue accounts followed up.</p></div>
+        <div class="card"><h3>Monthly Reporting</h3><p>Profit &amp; Loss and Balance Sheet with plain-English notes on what changed.</p></div>
+        <div class="card"><h3>Software Setup &amp; Clean-up</h3><p>New file setup, chart of accounts tidy-ups and fixing backlogged or messy books.</p></div>
+      </div>
+    </section>
+
+    <section id="tools">
+      <h2>Tools &amp; Skills</h2>
+      <p class="sub">[Edit this list to match what you've actually learned and used.]</p>
+      <div class="tags">
+        <span class="tag">Xero</span><span class="tag">MYOB</span><span class="tag">QuickBooks Online</span>
+        <span class="tag">Excel / Google Sheets</span><span class="tag">Bank reconciliation</span>
+        <span class="tag">GST &amp; BAS</span><span class="tag">Payroll &amp; STP</span>
+        <span class="tag">Accounts payable/receivable</span><span class="tag">Month-end close</span>
+        <span class="tag">Data entry accuracy</span><span class="tag">Client communication</span>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>Sample Work</h2>
+      <p class="sub">Demonstrations using fictional data. No client information is ever shared.</p>
+
+      <h3 style="margin:0 0 10px">Sample: Monthly Profit &amp; Loss (fictional café)</h3>
+      <table>
+        <thead><tr><th>Account</th><th class="num">This month</th><th class="num">Last month</th><th class="num">Change</th></tr></thead>
+        <tbody>
+          <tr><td>Sales</td><td class="num">$18,450</td><td class="num">$17,200</td><td class="num">+7.3%</td></tr>
+          <tr><td>Cost of goods sold</td><td class="num">$6,090</td><td class="num">$5,720</td><td class="num">+6.5%</td></tr>
+          <tr><td><strong>Gross profit</strong></td><td class="num"><strong>$12,360</strong></td><td class="num"><strong>$11,480</strong></td><td class="num"><strong>+7.7%</strong></td></tr>
+          <tr><td>Wages &amp; super</td><td class="num">$6,800</td><td class="num">$6,800</td><td class="num">0.0%</td></tr>
+          <tr><td>Rent</td><td class="num">$2,400</td><td class="num">$2,400</td><td class="num">0.0%</td></tr>
+          <tr><td>Other expenses</td><td class="num">$1,310</td><td class="num">$1,150</td><td class="num">+13.9%</td></tr>
+          <tr><td><strong>Net profit</strong></td><td class="num"><strong>$1,850</strong></td><td class="num"><strong>$1,130</strong></td><td class="num"><strong>+63.7%</strong></td></tr>
+        </tbody>
+      </table>
+      <p class="note">Commentary: Sales rose on higher weekend trade. Other expenses increased due to a one-off equipment repair, which I coded separately so it doesn't distort next month's comparison.</p>
+
+      <h3 style="margin:32px 0 10px">More samples to add</h3>
+      <div class="grid">
+        <div class="card"><h3>Bank reconciliation walkthrough</h3><p>[Link a screenshot or short write-up from a practice file.]</p></div>
+        <div class="card"><h3>BAS worksheet example</h3><p>[Link a fictional BAS workpaper showing GST on sales and purchases.]</p></div>
+        <div class="card"><h3>Chart of accounts template</h3><p>[Link a downloadable template you've built for small businesses.]</p></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p class="sub">From client-facing marketing to the numbers behind the business.</p>
+      <p>I started my career as a branch marketing assistant at Motortrade, where I worked with customers, tracked campaign results and learned how much a business depends on organised, accurate records. That pushed me towards bookkeeping, and I'm now building a practice focused on helping Australian small businesses stay on top of their finances.</p>
+      <p>I'm detail-oriented, reliable with deadlines, and happy to explain things in plain language.</p>
+
+      <div class="timeline" style="margin-top:28px">
+        <div class="item"><h3>Bookkeeping practice</h3><div class="when">[Year] – Present</div><p>[Your business name / services you currently offer.]</p></div>
+        <div class="item"><h3>[Bookkeeping qualification, e.g. Cert IV in Bookkeeping]</h3><div class="when">[In progress / Year completed] · [Provider]</div></div>
+        <div class="item"><h3>Branch Marketing Assistant · Motortrade</h3><div class="when">[Years]</div><p>Customer-facing work, campaign tracking and reporting, and day-to-day branch administration.</p></div>
+      </div>
+      <p class="note">[Add your BAS agent / Tax Practitioners Board registration status here once you have it, and keep this section accurate.]</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="sub">Free 20-minute chat to see if we're a good fit.</p>
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:you@example.com">you@example.com</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/your-profile">linkedin.com/in/your-profile</a></li>
+        <li>Location: [City, State], Australia · Working remotely with clients nationwide</li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="yr"></span> [Your Name]. All sample figures are fictional.</div>
+</footer>
+<script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+</body>
+</html>
